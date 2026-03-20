@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manish Pariyar — Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">Manish Pariyar</div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero / About -->
+  <section id="about">
+    <img src="profile.png" alt="Photo of Manish Pariyar" class="avatar" />
+    <h1>Manish <span class="accent">Pariyar</span></h1>
+    <p class="tagline">UX Designer &amp; Web Developer</p>
+    <p class="bio">
+      A driven Information Technology student with a keen interest in UX design,
+      web development, and building real-world applications. I enjoy turning ideas
+      into clean, functional digital experiences and am always eager to learn new
+      technologies and collaborate on meaningful projects.
+    </p>
+    <div class="btn-group">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-dark">
+    <h2>My <span class="accent">Skills</span></h2>
+
+    <div class="cards-grid">
+
+      <div class="card reveal">
+        <h3>Technical Skills</h3>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Java</span>
+          <span class="tag">Kotlin</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Git</span>
+          <span class="tag">Figma</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h3>Soft Skills</h3>
+        <div class="tags">
+          <span class="tag">Communication</span>
+          <span class="tag">Teamwork</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Time Management</span>
+          <span class="tag">Adaptability</span>
+          <span class="tag">Critical Thinking</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education & Experience -->
+  <section id="experience">
+    <h2>Education &amp; <span class="accent">Experience</span></h2>
+
+    <div class="two-col">
+
+      <!-- Education column -->
+      <div>
+        <h3 class="col-label">Education</h3>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2024 — Present</div>
+          <div class="t-title">Bachelor of Information Technology</div>
+          <div class="t-place">Skyline Higher Education Australia</div>
+          <p>Studying UX principles, server-side architecture, and interactive web design.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2022 — 2024</div>
+          <div class="t-title">Diploma and Advance Diploma in Information Technology</div>
+          <div class="t-place">SABT NSW, Sydney</div>
+          <p>Covered web development basics, networking, and database management.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2018</div>
+          <div class="t-title">High School Certificate (HSC)</div>
+          <div class="t-place">Triton International College, Kathmandu, Nepal</div>
+          <p>Focused on Biology, Physics and Chemistry.</p>
+        </div>
+      </div>
+
+      <!-- Experience column -->
+      <div>
+        <h3 class="col-label">Experience</h3>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2024 — Present</div>
+          <div class="t-title">Freelance Web Designer</div>
+          <div class="t-place">Self-Employed</div>
+          <p>Design and develop responsive websites for small businesses using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2023 — 2024</div>
+          <div class="t-title">Junior UX Intern</div>
+          <div class="t-place">PixelPath Studio, Sydney</div>
+          <p>Assisted with wireframing, user research, and usability testing for client apps.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="t-date">2022 — 2023</div>
+          <div class="t-title">IT Support Assistant</div>
+          <div class="t-place">Bright Futures Tutoring Centre</div>
+          <p>Maintained and redesigned the centre's website for improved usability.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-dark">
+    <h2>My <span class="accent">Projects</span></h2>
+
+    <div class="cards-grid">
+
+      <div class="card reveal">
+        <div class="project-num">01</div>
+        <h3>Expense Tracking App</h3>
+        <p>An Android expense tracking app built with Kotlin, SQLite and Jetpack components. Users can add, view and delete income and expense records with a clean, intuitive interface.</p>
+        <div class="tags">
+          <span class="tag">Kotlin</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Jetpack</span>
+          <span class="tag">Android</span>
+        </div>
+        <div class="btn-group">
+          <a href="https://github.com/mpariyar129-beep/IncomeExpenseManagement.git" class="btn btn-outline btn-sm">GitHub</a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="project-num">02</div>
+        <h3>Weather App</h3>
+        <p>A responsive weather app that fetches real-time weather data from an API and displays temperature, conditions, and forecasts for any city.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Weather API</span>
+        </div>
+        <div class="btn-group">
+          <a href="https://github.com/mpariyar129-beep/weather-app.git" class="btn btn-outline btn-sm">GitHub</a>
+          <a href="https://weather-app-one-nu-88.vercel.app/" class="btn btn-primary btn-sm">Live Demo</a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="project-num">03</div>
+        <h3>Cafe Website</h3>
+        <p>A fully responsive café landing page featuring a menu section, about page, image gallery, and a contact form with JavaScript validation.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="btn-group">
+          <a href="https://github.com/mpariyar129-beep/cafe-website.git" class="btn btn-outline btn-sm">GitHub</a>
+          <a href="https://cafe-website-phi-eight.vercel.app/" class="btn btn-primary btn-sm">Live Demo</a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="project-num">04</div>
+        <h3>Music Website</h3>
+        <p>A music streaming-style website with a built-in audio player, playlist functionality, and a clean responsive layout.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="btn-group">
+          <a href="https://github.com/mpariyar129-beep/music--palyer.git" class="btn btn-outline btn-sm">GitHub</a>
+          <a href="https://music-palyer-green.vercel.app" class="btn btn-primary btn-sm">Live Demo</a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="project-num">05</div>
+        <h3>Task Manager</h3>
+        <p>A browser-based task manager where users can add, complete, and delete tasks. Tasks are saved to localStorage so they persist on page refresh.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="btn-group">
+          <a href="https://github.com/mpariyar129-beep/taskManager.git" class="btn btn-outline btn-sm">GitHub</a>
+          <a href="https://task-manager-fawn-tau.vercel.app/" class="btn btn-primary btn-sm">Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Get In <span class="accent">Touch</span></h2>
+
+    <div class="two-col">
+
+      <div class="reveal">
+        <p class="bio">I am open to internships, freelance work, or just a friendly chat about UX and web dev!</p>
+        <ul class="contact-list">
+          <li>✉ <a href="mailto:mpariyar129@email.com">mpariyar129@email.com</a></li>
+          <li>in <a href="https://www.linkedin.com/in/manish-pariyar-21879a3b8/" target="_blank">linkedin.com/in/manishpariyar</a></li>
+          <li>⌥ <a href="https://github.com/mpariyar129-beep" target="_blank">github.com/mpariyar129-beep</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact form with validation -->
+      <form id="contactForm" class="contact-form reveal" novalidate>
+
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Manish Pariyar" />
+          <span class="form-error" id="nameError">Please enter your name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="hello@example.com" />
+          <span class="form-error" id="emailError">Please enter a valid email.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project…"></textarea>
+          <span class="form-error" id="messageError">Please enter a message.</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div class="form-success" id="formSuccess">✓ Message sent! I will get back to you soon.</div>
+
+      </form>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Manish Pariyar — Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+
+
+  <script src="main.js"></script>
+
+</body>
+</html>
